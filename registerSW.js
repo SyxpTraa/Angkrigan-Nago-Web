@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Angkrigan-Nago-Web/sw.js', { scope: '/Angkrigan-Nago-Web/' })})}
